@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>稳定远程入口</title>
+    <style>
+      :root { color-scheme: dark; font-family: "Segoe UI", "Microsoft YaHei UI", sans-serif; }
+      * { box-sizing: border-box; }
+      body { min-height: 100vh; margin: 0; display: grid; place-items: center; padding: 24px;
+        color: #edf4fb; background: radial-gradient(circle at 20% 15%, #173047, transparent 35%),
+        radial-gradient(circle at 80% 85%, #243344, transparent 35%), #090d13; }
+      main { width: min(760px, 100%); }
+      .eyebrow { margin: 0 0 10px; color: #73c9ff; font: 700 11px Consolas, monospace; letter-spacing: .16em; }
+      h1 { margin: 0 0 12px; font-size: clamp(32px, 8vw, 54px); letter-spacing: -.05em; }
+      .copy { margin: 0 0 28px; color: #91a1b2; line-height: 1.7; }
+      .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+      a { display: block; padding: 24px; border: 1px solid rgba(220,238,255,.13); border-radius: 16px;
+        color: inherit; text-decoration: none; background: rgba(18,26,36,.8);
+        transition: transform .16s ease, border-color .16s ease, background .16s ease; }
+      a:hover { transform: translateY(-2px); border-color: rgba(115,201,255,.4); background: rgba(24,40,53,.9); }
+      h2 { margin: 0 0 9px; font-size: 21px; }
+      p { margin: 0; color: #8d9daf; font-size: 13px; line-height: 1.6; }
+      .arrow { display: inline-block; margin-top: 20px; color: #73c9ff; font: 600 12px Consolas, monospace; }
+      footer { margin-top: 22px; color: #637284; font-size: 11px; }
+      @media (max-width: 620px) { .grid { grid-template-columns: 1fr; } }
+    </style>
+  </head>
+  <body>
+    <main>
+      <p class="eyebrow">STABLE ACCESS PORTAL</p>
+      <h1>稳定远程入口</h1>
+      <p class="copy">固定地址不会变化。打开后会读取当前可用的加密服务地址并自动跳转。</p>
+      <div class="grid">
+        <a href="./remote.html">
+          <h2>远程控制桌面</h2>
+          <p>进入当前远程控制网站，输入固定的远程控制密码。</p>
+          <span class="arrow">进入控制 →</span>
+        </a>
+        <a href="./transfer.html">
+          <h2>文件与文字传输</h2>
+          <p>免密上传文件或文字；公司端登录后统一复制和下载。</p>
+          <span class="arrow">进入中转站 →</span>
+        </a>
+      </div>
+      <footer>如果跳转失败，请刷新页面或稍后重试。</footer>
+    </main>
+  </body>
+</html>
